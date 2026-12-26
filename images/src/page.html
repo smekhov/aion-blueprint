@@ -1,0 +1,46 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:I;src:url("InterVariable.ttf");font-weight:100 900}
+:root{--bg:#f4f2ee;--ink:#111;--mut:#5a5955;--line:#cfcdc6;--g:#1f8f4e;--w:#fff}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:3600px;background:var(--bg);color:var(--ink);font:400 32px/1.4 I;padding:64px 72px 60px;display:flex;flex-direction:column;justify-content:space-between}
+.top{display:flex;justify-content:space-between;font-weight:600;font-size:32px}.top span:last-child{color:var(--mut)}
+h1{font-size:136px;line-height:1;letter-spacing:-.045em;font-weight:700}.first h1{font-size:150px}
+.tag{font-size:54px;line-height:1.15;letter-spacing:-.02em;font-weight:600;color:var(--g);margin-top:22px}
+.lead{font-size:38px;line-height:1.42;margin-top:36px;color:#2b2b29}
+.strip{display:flex;gap:10px}.strip i{flex:1 1 0;border-top:12px solid var(--line);padding-top:12px;font:500 24px/1.2 I;color:#77756e;text-align:left;letter-spacing:-.02em}.strip i.on{border-color:var(--g);color:var(--ink);font-weight:700}
+.box{position:relative;border:3px solid var(--ink);border-radius:18px;padding:84px 40px 44px;background:#faf9f6}
+.box.lp{padding-right:122px}.ft{position:absolute;left:-3px;top:-3px;background:var(--ink);color:#fff;font-weight:600;font-size:30px;padding:10px 26px;border-radius:18px 0 18px 0}
+.row{display:flex;gap:20px;justify-content:center}.nd{flex:1;background:var(--w);border:2.5px solid #a9a79f;border-radius:14px;padding:20px 22px;text-align:center;min-height:118px;display:flex;flex-direction:column;justify-content:center}
+.nd b{font-weight:650;font-size:36px;line-height:1.2;letter-spacing:-.01em}.nd span{font-size:29px;line-height:1.28;color:var(--mut);margin-top:5px}
+.nd.b{background:var(--ink);border-color:var(--ink);color:#fff}.nd.b span{color:#cfcdc6}.nd.g{border:5px solid var(--g)}.nd.d{border-style:dashed;border-color:#77756e}
+svg.c{display:block;width:100%;height:54px;overflow:visible}svg.ret{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.rt{position:absolute;writing-mode:vertical-rl;transform:translate(-50%,-50%) rotate(180deg);font-size:30px;font-weight:600;color:var(--g);white-space:nowrap;background:#faf9f6;padding:14px 0;line-height:1}
+.under{margin-top:34px;border-top:3px dashed #77756e;padding-top:24px;text-align:center}.under b{font-weight:650;font-size:36px}.under span{display:block;font-size:29px;color:var(--mut)}
+h2{font-size:44px;font-weight:700;letter-spacing:-.02em;margin-bottom:24px}
+ol{list-style:none;padding:0;display:grid;gap:22px}ol li{display:flex;gap:24px;font-size:36px;line-height:1.36}ol li em{flex:none;width:50px;height:50px;border-radius:50%;background:var(--ink);color:#fff;font:600 28px/50px I;text-align:center}
+.miss{display:grid;gap:15px}.miss div{display:flex;gap:22px;font-size:36px;line-height:1.3;align-items:flex-start}.miss i{flex:none;width:36px;height:36px;border:3.5px solid var(--ink);border-radius:7px;margin-top:5px}
+.brk{display:flex;gap:40px;align-items:center;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);padding:34px 0}.brk b{flex:none;font-size:84px;letter-spacing:-.04em;line-height:1;font-weight:700}.brk span{font-size:34px;line-height:1.36}
+.ask{background:var(--ink);color:#fff;border-radius:18px;padding:36px 42px}.ask p{font-weight:600;font-size:34px;margin-bottom:16px;color:#7bd8a0}.ask pre{font:500 34px/1.5 "SF Mono",Menlo,monospace;white-space:pre}
+.foot{display:flex;justify-content:space-between;font-size:30px;color:var(--mut)}
+</style><body></body><script src="pages.js"></script><script>
+const i=+new URLSearchParams(location.search).get('i'),p=P[i],E=(h)=>h;
+document.body.className=i?'':'first';
+document.body.innerHTML=`<div class=top><span>AION Blueprint</span><span>${i+1} / ${P.length}</span></div>
+<div><h1>${p.title}</h1><p class=tag>${p.tag}</p><p class=lead>${p.p}</p></div>
+${i?`<div class=strip>${L.map((x,k)=>`<i class="${k==i-1?'on':''}">${x}</i>`).join('')}</div>`:''}
+<div class="box ${p.loop?'lp':''}"><div class=ft>${p.frame}</div>${p.rows.map((r,k)=>(k?'<svg class=c></svg>':'')+`<div class=row>${r.map(n=>`<div class="nd ${n.k||''}"><b>${n.t}</b><span>${n.s}</span></div>`).join('')}</div>`).join('')}
+${p.under?`<div class=under><b>${p.under.t}</b><span>${p.under.s}</span></div>`:''}<svg class=ret></svg><div class=rt>${p.loop||''}</div></div>
+<div><h2>${p.howT||'How it works'}</h2><ol>${p.how.map((h,k)=>`<li><em>${k+1}</em><span>${h}</span></li>`).join('')}</ol></div>
+${p.miss?`<div><h2>Do you have it?</h2><div class=miss>${p.miss.map(m=>`<div><i></i><span>${m}</span></div>`).join('')}</div></div>`:''}
+${p.brk?`<div class=brk><b>${p.brk[0]}</b><span>${p.brk[1]}</span></div>`:''}
+<div class=ask><p>Paste this into your agent</p><pre>${p.ask}</pre></div>
+<div class=foot><span>@alexsmekhov</span><span>github.com/smekhov/aion-blueprint</span></div>`;
+document.fonts.ready.then(()=>{
+ const rows=[...document.querySelectorAll('.row')],box=document.querySelector('.box'),B=box.getBoundingClientRect(),ox=B.left+3,oy=B.top+3;
+ document.querySelectorAll('svg.c').forEach((s,k)=>{const S=s.getBoundingClientRect(),c=r=>[...r.children].map(e=>{const b=e.getBoundingClientRect();return b.left+b.width/2-S.left}),fr=p.rows[k+1][0].from,a=c(rows[k]).filter((_,j)=>fr==null||j==fr),b=c(rows[k+1]),m=S.width/2;
+  let d='';const one=a.length==1&&b.length==1&&Math.abs(a[0]-b[0])<2;if(one)d=`M${m} 0V46`;else{const y=a.length>1?22:20;a.forEach(x=>d+=`M${x} 0V${y}`);b.forEach(x=>d+=`M${x} ${y}V46`);const all=[...a,...b];d+=`M${Math.min(...all)} ${y}H${Math.max(...all)}`}
+  s.innerHTML=`<path d="${d}" fill=none stroke=#111 stroke-width=3 />`+b.map(x=>`<path d="M${x-9} 42L${x} 54L${x+9} 42Z" fill=#111 />`).join('')});
+ if(p.loop){const f=rows[p.loopFrom??rows.length-1].lastChild.getBoundingClientRect(),t=rows[p.loopTo].lastChild.getBoundingClientRect(),x1=f.right-ox,x2=t.right-ox,y1=f.top+f.height/2-oy,y2=t.top+t.height/2-oy,x=B.width-62;
+  document.querySelector('svg.ret').innerHTML=`<path d="M${x1} ${y1}H${x}V${y2}H${x2+12}" fill=none stroke=#1f8f4e stroke-width=4 stroke-linejoin=round /><path d="M${x2+16} ${y2-11}L${x2} ${y2}L${x2+16} ${y2+11}Z" fill=#1f8f4e />`;
+  const r=document.querySelector('.rt');r.style.left=x+'px';r.style.top=(y1+y2)/2+'px';window.loopFit=[r.offsetHeight,Math.abs(y1-y2)]}
+ document.title='ready'});
+</script>
