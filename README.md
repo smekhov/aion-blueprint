@@ -1,6 +1,6 @@
 # AION Blueprint
 
-The architecture behind AION, the AI operating system I use to launch and run my own projects. Written for your agent, so it can build the same thing with you or find what your current setup is missing.
+The architecture I'm building AION on, the AI system I use to launch and run my own projects. Written for your agent, so it can build the same thing with you or find what your current setup is missing.
 
 ## Use it
 
@@ -21,7 +21,7 @@ Already have one? It scores it out of 28 and starts with the gap that matters mo
 | [AION.md](AION.md) | Entry point. Two modes, the phases and the points where the agent stops and asks you |
 | [AUDIT.md](AUDIT.md) | 28 yes/no checks across 7 layers. Each one needs evidence |
 | [LAYERS.md](LAYERS.md) | How to build each layer: smallest version, data, build steps, test |
-| [LESSONS.md](LESSONS.md) | What broke in my system and the rule each failure became |
+| [LESSONS.md](LESSONS.md) | What broke in my system and the rule that follows from it |
 | [NEXT.md](NEXT.md) | For systems that already score well: how it improves itself |
 | [images/](images) | The seven layers as pictures |
 
@@ -34,6 +34,8 @@ Already have one? It scores it out of 28 and starts with the gap that matters mo
 5. **Approval.** Nothing gets sent or paid without your yes.
 6. **Learning.** Your corrections become rules that were tested first.
 7. **Watchdogs.** Limits, stuck jobs, stale data, cost.
+
+This is the target design. My own system runs on parts of it and doesn't pass all 28 checks yet.
 
 There's no AION code here. My system is wired to my accounts and my machine, so copying it wouldn't help you. The design, the checks and the mistakes do transfer. The numbers come from one person's system and nobody has verified them independently.
 

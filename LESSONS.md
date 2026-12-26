@@ -1,12 +1,12 @@
-# What broke, and the rule it became
+# What broke, and the rule that follows
 
-These come from one person's system: one laptop, one small server, model subscriptions, late 2026. The numbers are my own logs. Take the failure modes and measure the sizes yourself.
+These come from one person's system: one laptop, one small server, model subscriptions, late 2026. The numbers are my own logs. Take the failure modes and measure the sizes yourself. The right column is the rule I'd start with. Not all of them are fully enforced in my system yet.
 
 During an audit, look for each of these.
 
 ## Work
 
-| What happened | What it became |
+| What happened | The rule |
 |---|---|
 | The same task was picked up 166 times in 2.3 hours. It had a goal for next week and no start date | A task that comes back unchanged gets a cooldown: 20 minutes, 2 hours, 6 hours, a day. Tasks have a start date |
 | 323 passes in one evening moved nothing forward | Progress means a finished check or a changed status. Three identical failures stop the job |
@@ -18,15 +18,15 @@ During an audit, look for each of these.
 
 ## Cost
 
-| What happened | What it became |
+| What happened | The rule |
 |---|---|
-| 61% of everything read went to calls with more than 150,000 tokens of context | A context pack per task, with a cap. It helped more than changing models |
+| 61% of everything read went to calls with more than 150,000 tokens of context | A context pack per task, with a cap |
 | Agents woke up on schedule, read everything and found nothing to do | Code checks for work first |
 | The quota regulator had no data and switched to full speed | No data means economy mode |
 
 ## Quality
 
-| What happened | What it became |
+| What happened | The rule |
 |---|---|
 | Twenty roles brought waiting and lost context | Six roles, and the rest moved into skills |
 | 23 of 37 proposed lessons were rejected: they made another case worse, improved nothing or loosened a safety rule | No lesson goes in without a before and after |
@@ -36,7 +36,7 @@ During an audit, look for each of these.
 
 ## Trust
 
-| What happened | What it became |
+| What happened | The rule |
 |---|---|
 | An agent took "ok, go" on a general question as permission to send | A yes counts only for the exact text and recipient |
 | The system guessed 89% of my answers on 263 live decisions. Always guessing yes would have scored 90% | Accuracy counts only against that baseline, and noes and edits are scored separately. No autonomy yet |

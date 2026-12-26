@@ -1,6 +1,6 @@
 # Next: a system that improves itself
 
-Open this after one loop runs every day and the audit score is above 20. My own system does only part of this. Treat it as a direction.
+Open this after one loop runs every day and the audit score is 22 or higher. My own system does only part of this. Treat it as a direction.
 
 ## What may change and what may not
 

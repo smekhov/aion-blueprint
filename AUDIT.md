@@ -4,7 +4,7 @@ Read-only. The score shows where to look. It does not measure how good the busin
 
 ## 1. Inventory
 
-List every system that uses a model or feeds one: agents, bots, scheduled jobs, skills, hooks, tool servers, memory files, evals, dashboards. For each one write what it does, whether it works and how you know, where its tasks come from, where the result goes, what it costs, who checks it, and what it remembers.
+List every system that uses a model or feeds one: agents, bots, scheduled jobs, skills, hooks, tool servers, memory files, evals, dashboards. For each one write what it does, whether it works and how you know, where its tasks come from, where the result goes, what it costs, who checks it, and what it remembers. Group small items by system and keep the table under 20 rows. "Unknown" is a valid answer.
 
 Places to look:
 
@@ -23,6 +23,8 @@ Answer each check with one of these:
 - **no** (0): missing, or it exists only as text in a prompt where the check asks for code
 - **not checked** (0): something is there, but proving that it works needs a run or access you don't have. Say what you need
 - **n/a** (0, take it out of the total): can't apply here. Say why. A system that never sends anything still needs a gate before it starts, but has no sending to test today
+
+An agent here is any process where a model picks the actions, including sessions the owner starts by hand. If a check says "every", one counterexample from the last seven days makes it a no.
 
 "Partly" is a no with a note. A document that describes a feature is not evidence that the feature works.
 
@@ -59,7 +61,7 @@ Answer each check with one of these:
 |---|---|---|
 | 13 | The author of the work can't mark it done | Tasks where author and accepter match. Expect zero |
 | 14 | Whatever code can check is checked by code, and a failure blocks the task | The last blocked result |
-| 15 | A reviewer starts with a clean context, on a different model family where possible | The reviewer's input |
+| 15 | A reviewer gets the task, the definition of done and the result, without the author's notes. A different model family if you have one | The reviewer's input |
 | 16 | A finished result is linked to what happened next: sales, conversion, open rate, hours saved | One task in the log with its number |
 
 ### Approval
@@ -67,7 +69,7 @@ Answer each check with one of these:
 | # | Check | Evidence |
 |---|---|---|
 | 17 | Sending, publishing, paying and deleting go through a gate in code | The hook or server rule |
-| 18 | The agent's own credentials can't approve anything | The test, or the rule in code |
+| 18 | No credential the agent can read can approve anything | The test, or the rule in code |
 | 19 | A yes is tied to the exact content. If the content changes, the yes is void | The stored hash and the comparison |
 | 20 | Repeating a run can't send or pay twice | The key checked before the action |
 

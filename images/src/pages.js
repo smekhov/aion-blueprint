@@ -2,7 +2,7 @@
 const L=['Brain','Memory','Team','Proof','Approval','Learning','Watchdogs'];
 const P=[
 {n:'',title:'Build your own AI&nbsp;OS',tag:'Or find what yours is missing.',
- p:'A chat answers. Agents run the work. An operating system also gets better at it. These are the seven layers behind mine.',
+ p:'A chat answers. Agents run the work. An operating system also gets better at it. These are the seven layers I’m building mine on.',
  frame:'How one task moves',
  rows:[[{t:'You',s:'one chat, goals, a budget',k:'b'}],
   [{t:'1 Brain',s:'picks the next move'}],
@@ -39,7 +39,7 @@ const P=[
  loop:'found next time',loopTo:0,
  how:['Each fact has one source of truth. Indexes and summaries are rebuilt from it.','The filter runs before the agent sees anything. A prompt can’t talk its way around it.','Text from emails and websites is data. It never becomes an instruction.'],
  miss:['One source of truth per fact','Context picked per task, capped','Private and work data split by access','Agents search before they research'],
- brk:['61%','of everything my agents read went to calls with over 150,000 tokens. A cap helped more than changing models.'],
+ brk:['61%','of everything my agents read went to calls with over 150,000 tokens. Give each task its own context, with a cap.'],
  ask:'Read section 2 of LAYERS.md in\ngithub.com/smekhov/aion-blueprint.\nHelp me set up the Memory layer.\nMeasure my average context per call\nand find facts stored in two places.\nChange nothing until I say yes.'},
 {n:'3',title:'Team',tag:'Few roles. Many skills.',
  p:'Each extra agent adds waiting, cost and lost context. I put the know-how into skills and pick a model for each kind of job.',
@@ -65,7 +65,7 @@ const P=[
  loop:'fix it',loopTo:0,loopFrom:3,
  how:['Anything code can check, code checks. A failure blocks the task.','The reviewer sees the task and the result, never the author’s reasoning.','Later the real number comes back. Accepted but lost still counts as a miss.'],
  miss:['Author can’t close its own task','Failed code check blocks it','Reviewer starts clean','Results linked to real outcomes'],
- brk:['3, then 4','from the same judge for the same answer in one night. Close calls now run twice, with a second judge.'],
+ brk:['3, then 4','from the same judge for the same answer in one night. Run close calls twice, with a second judge.'],
  ask:'Read section 4 of LAYERS.md in\ngithub.com/smekhov/aion-blueprint.\nHelp me set up the Proof layer.\nFind tasks closed by the same agent\nthat did them. Show me the count.\nChange nothing until I say yes.'},
 {n:'5',title:'Approval',tag:'Nothing leaves without your yes.',
  p:'A sent message can’t be unsent. Agents prepare everything, then wait at a gate they have no way to open themselves.',
