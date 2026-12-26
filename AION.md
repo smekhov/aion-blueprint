@@ -108,4 +108,4 @@ Leave these out until the first loop has run for a week: more roles, a vector da
 
 Run `AUDIT.md` again and show the score before and after. Then show what matters more: did the number from question 1 move, what did the system cost, and how many results the owner accepted without edits. If the score went up and those didn't, say so.
 
-When the score is above 20 and one loop runs every day, open `NEXT.md`.
+When the score is 22 or higher and one loop runs every day, open `NEXT.md`.
