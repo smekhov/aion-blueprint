@@ -56,4 +56,6 @@ Examples and the log stay in `~/.agent-clone`, readable only by you. `check` and
 
 [`film.html`](film.html) replays the log. Open it in a browser. One dot is one review: red is rejected, white is passed. The six exchanges are translated from Russian, and the agent lines are shortened. `film-data.js` holds times, channels and verdicts from my log, with no message text beyond those six.
 
+The space station film in my post uses the same log. Its scenes are AI-generated (GPT Image 2.6 stills, Kling 3.0 in 4K). The screens inside them are drawn by code from `film-data.js`, and the two exchanges shown are shortened.
+
 Make one from your own log with `python3 clone.py film`. The cards quote your real messages, so read them before you post.
