@@ -23,6 +23,7 @@ Already have one? It scores it out of 28 and starts with the gap that matters mo
 | [LAYERS.md](LAYERS.md) | How to build each layer: smallest version, data, build steps, test |
 | [LESSONS.md](LESSONS.md) | What broke in my system and the rule that follows from it |
 | [NEXT.md](NEXT.md) | For systems that already score well: how it improves itself |
+| [clone/](clone) | A clone of you that reviews what your agents send you. Runs on your own logs |
 | [images/](images) | The seven layers as pictures |
 
 ## The seven layers
