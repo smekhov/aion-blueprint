@@ -56,18 +56,4 @@ Examples and the log stay in `~/.agent-clone`, readable only by you. `check` and
 
 [`film.html`](film.html) replays the log. Open it in a browser. One dot is one review: red is rejected, white is passed. The six exchanges are translated from Russian, and the agent lines are shortened. `film-data.js` holds times, channels and verdicts from my log, with no message text beyond those six.
 
-The control room film in my post is in [`control-room/`](control-room/film.html). Open it in a browser: everything is drawn live by one HTML file, no AI video. It replays the same log.
-
-- Every bright dot in a cluster is one review. Red is rejected, pale blue is passed. The faint dust and the flying cards are decoration.
-- The five exchanges and the "my clone says" lines are real rejections, translated from Russian and shortened.
-- The raw log, the tries, the histogram and the counters come straight from `film-data.js`.
-
-To render it to 2160x2700 at 60 fps you need Node, `playwright-core`, a headless Chromium, ffmpeg and Python with numpy:
-
-```
-cd clone/control-room
-python3 sound.py
-AUDIO=mix.wav B=8 PW=/path/to/playwright-core CHROME=/path/to/chromium node render.cjs film.mp4
-```
-
 Make one from your own log with `python3 clone.py film`. The cards quote your real messages, so read them before you post.
