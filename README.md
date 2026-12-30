@@ -24,7 +24,6 @@ Already have one? It scores it out of 28 and starts with the gap that matters mo
 | [LESSONS.md](LESSONS.md) | What broke in my system and the rule that follows from it |
 | [NEXT.md](NEXT.md) | For systems that already score well: how it improves itself |
 | [clone/](clone) | A clone of you that reviews what your agents send you. Runs on your own logs |
-| [baseline/](baseline) | Checks whether an AI that predicts you beats always guessing your most common answer. My own 274 decisions included |
 | [images/](images) | The seven layers as pictures |
 
 ## The seven layers
